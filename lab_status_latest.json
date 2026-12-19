@@ -1,26 +1,26 @@
 {
   "schema": "ai-trading-lab/status/v1",
-  "generated_utc": "2026-12-04T22:09:14Z",
-  "today_new_york": "2026-12-04",
+  "generated_utc": "2026-12-19T00:50:12Z",
+  "today_new_york": "2026-12-18",
   "today_is_trading_day": true,
-  "expected_trading_day": "2026-12-04",
+  "expected_trading_day": "2026-12-18",
   "report_status": "INCOMPLETE",
   "status_notes": [
-    "Schattenbetrieb fuer 2026-12-04 laeuft noch: Tageswerte folgen",
-    "Datenjob fuer 2026-12-04 laeuft noch: Datenqualitaet folgt",
+    "Kein abgeschlossener Schattenbetrieb fuer 2026-12-18",
+    "Datenjob fuer 2026-12-18 laeuft noch: Datenqualitaet folgt",
     "Schluessel-Sitzung nicht aktiv: automatische Laeufe bekommen keine Kursdaten (keys unlock)"
   ],
   "components": {
     "shadow_session": {
-      "status": "RUNNING",
-      "trading_day": "2026-12-04",
-      "last_update_utc": "2026-12-04T22:09:14Z",
+      "status": "MISSING",
+      "trading_day": null,
+      "last_update_utc": null,
       "daily_report": false
     },
     "datajob": {
       "status": "RUNNING",
-      "session": "2026-12-04",
-      "started_utc": "2026-12-04T22:09:14Z",
+      "session": "2026-12-18",
+      "started_utc": "2026-12-19T00:50:12Z",
       "finished_utc": null
     },
     "key_session": {
@@ -29,7 +29,7 @@
     }
   },
   "day": {
-    "trading_day": "2026-12-04",
+    "trading_day": "2026-12-18",
     "simulated_trades": null,
     "virtual_pnl_usd": null,
     "fees_usd": null,
@@ -38,7 +38,7 @@
     "virtual_cash_usd": null
   },
   "last_complete_day": {
-    "trading_day": "2026-11-16",
+    "trading_day": "2026-12-04",
     "simulated_trades": 0,
     "virtual_pnl_usd": 0.0,
     "virtual_equity_usd": 4908.97
@@ -47,7 +47,7 @@
     "exists": true,
     "start_cash_usd": 5000.0,
     "virtual_equity_usd": 4908.97,
-    "as_of_trading_day": "2026-11-16",
+    "as_of_trading_day": "2026-12-04",
     "cumulative_pnl_usd": -91.03,
     "simulated_trades_total": 3,
     "open_positions": 0
@@ -60,20 +60,15 @@
     "basis": "Simulierte Orders und Trades laufen nur im Schatten-Depot des Labs. An einen Broker wird nichts gesendet: keine Broker-Anbindung, weder Echtgeld- noch Alpaca..."
   },
   "data_quality": {
-    "session": "2026-12-04",
+    "session": "2026-12-18",
     "symbols": null
   },
   "signals": {
-    "trading_day": "2026-12-04",
+    "trading_day": "2026-12-18",
     "skipped_signals": null,
     "data_gaps": null,
     "skip_reasons": null,
-    "symbols_blocked": [
-      {
-        "symbol": "AAPL",
-        "reason": "Daten nicht lesbar: Keine Schluessel-Sitzung aktiv (automatischer Lauf, kein Schluesselbund-Zugriff). Am Mac im Terminal einmal ausfuehren: python3 run_lab.p..."
-      }
-    ]
+    "symbols_blocked": []
   },
   "safety": {
     "paper_only": true,
@@ -84,5 +79,10 @@
     "confirmed_sources": 0,
     "modules_ok": true
   },
-  "errors": []
+  "errors": [
+    {
+      "component": "schattenbetrieb",
+      "message": "2026-12-18: die Handelszeit ist vorbei, Paper-Live startet am naechsten Handelstag"
+    }
+  ]
 }
