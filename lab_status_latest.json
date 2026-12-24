@@ -1,13 +1,14 @@
 {
   "schema": "ai-trading-lab/status/v1",
-  "generated_utc": "2026-12-19T00:50:12Z",
-  "today_new_york": "2026-12-18",
+  "generated_utc": "2026-12-24T15:16:13Z",
+  "today_new_york": "2026-12-24",
   "today_is_trading_day": true,
-  "expected_trading_day": "2026-12-18",
+  "expected_trading_day": "2026-12-23",
   "report_status": "INCOMPLETE",
   "status_notes": [
-    "Kein abgeschlossener Schattenbetrieb fuer 2026-12-18",
-    "Datenjob fuer 2026-12-18 laeuft noch: Datenqualitaet folgt",
+    "Kein abgeschlossener Schattenbetrieb fuer 2026-12-23",
+    "Datenjob fuer 2026-12-23 laeuft noch: Datenqualitaet folgt",
+    "Kein Lauf des Schattenbetriebs fuer 2026-12-23 gefunden",
     "Schluessel-Sitzung nicht aktiv: automatische Laeufe bekommen keine Kursdaten (keys unlock)"
   ],
   "components": {
@@ -19,8 +20,8 @@
     },
     "datajob": {
       "status": "RUNNING",
-      "session": "2026-12-18",
-      "started_utc": "2026-12-19T00:50:12Z",
+      "session": "2026-12-23",
+      "started_utc": "2026-12-24T15:16:12Z",
       "finished_utc": null
     },
     "key_session": {
@@ -29,7 +30,7 @@
     }
   },
   "day": {
-    "trading_day": "2026-12-18",
+    "trading_day": "2026-12-23",
     "simulated_trades": null,
     "virtual_pnl_usd": null,
     "fees_usd": null,
@@ -60,29 +61,24 @@
     "basis": "Simulierte Orders und Trades laufen nur im Schatten-Depot des Labs. An einen Broker wird nichts gesendet: keine Broker-Anbindung, weder Echtgeld- noch Alpaca..."
   },
   "data_quality": {
-    "session": "2026-12-18",
+    "session": "2026-12-23",
     "symbols": null
   },
   "signals": {
-    "trading_day": "2026-12-18",
+    "trading_day": "2026-12-23",
     "skipped_signals": null,
     "data_gaps": null,
     "skip_reasons": null,
-    "symbols_blocked": []
+    "symbols_blocked": null
   },
   "safety": {
     "paper_only": true,
     "real_orders_allowed": false,
     "orders_allowed": false,
-    "signals_allowed": false,
+    "signals_allowed": null,
     "paper_signals_switch": false,
     "confirmed_sources": 0,
     "modules_ok": true
   },
-  "errors": [
-    {
-      "component": "schattenbetrieb",
-      "message": "2026-12-18: die Handelszeit ist vorbei, Paper-Live startet am naechsten Handelstag"
-    }
-  ]
+  "errors": []
 }
