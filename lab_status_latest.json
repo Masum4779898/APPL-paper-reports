@@ -1,8 +1,8 @@
 {
   "schema": "ai-trading-lab/status/v1",
-  "generated_utc": "2026-12-25T01:47:37Z",
-  "today_new_york": "2026-12-24",
-  "today_is_trading_day": true,
+  "generated_utc": "2026-12-26T01:52:36Z",
+  "today_new_york": "2026-12-25",
+  "today_is_trading_day": false,
   "expected_trading_day": "2026-12-24",
   "report_status": "INCOMPLETE",
   "status_notes": [
@@ -21,8 +21,8 @@
     "datajob": {
       "status": "FAILED",
       "session": "2026-12-24",
-      "started_utc": "2026-12-24T21:46:47Z",
-      "finished_utc": "2026-12-24T21:46:48Z"
+      "started_utc": "2026-12-25T21:51:51Z",
+      "finished_utc": "2026-12-25T21:51:53Z"
     },
     "key_session": {
       "active": false,
